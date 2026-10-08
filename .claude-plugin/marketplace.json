@@ -1,0 +1,11 @@
+{
+  "name": "mustafa-plugins",
+  "owner": { "name": "Mustafa Khan" },
+  "plugins": [
+    {
+      "name": "cheap-delegates",
+      "source": "./plugins/cheap-delegates",
+      "description": "Subagents pinned to Haiku/Sonnet so an Opus session can hand off bulk reading, test runs, routine edits and web lookups at lower cost."
+    }
+  ]
+}

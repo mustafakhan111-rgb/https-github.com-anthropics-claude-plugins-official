@@ -1,0 +1,5 @@
+{
+  "name": "cheap-delegates",
+  "version": "0.1.0",
+  "description": "Subagents pinned to cheaper models (Haiku, Sonnet) for token-heavy, low-judgment work."
+}

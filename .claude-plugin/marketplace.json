@@ -1,11 +1,19 @@
 {
   "name": "mustafa-plugins",
-  "owner": { "name": "Mustafa Khan" },
+  "owner": {
+    "name": "Mustafa Khan"
+  },
   "plugins": [
     {
       "name": "cheap-delegates",
       "source": "./plugins/cheap-delegates",
       "description": "Subagents pinned to Haiku/Sonnet so an Opus session can hand off bulk reading, test runs, routine edits and web lookups at lower cost."
+    },
+    {
+      "name": "jeena-social",
+      "source": "./plugins/jeena-social",
+      "description": "Jeena Wellness social helpers: rule checker script, jeena-editor (Sonnet) and jeena-queue (Haiku) agents."
     }
-  ]
+  ],
+  "description": "Mustafa Khan's Claude Code plugins: cheaper-model delegates and Jeena Wellness social media tools."
 }

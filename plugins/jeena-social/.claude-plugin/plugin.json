@@ -1,0 +1,6 @@
+{
+  "name": "jeena-social",
+  "version": "0.1.0",
+  "description": "Jeena Wellness social media helpers: a zero-token rule checker plus cheap-model editor and queue agents.",
+  "author": { "name": "Mustafa Khan" }
+}
